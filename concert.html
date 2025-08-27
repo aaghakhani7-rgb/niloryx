@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NILORYX Fan Link</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Nunito', sans-serif;
+  background: url('https://images.unsplash.com/photo-1511376777868-611b54f68947?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+}
+
+body::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: -1;
+}
+
+h1 {
+  font-size: 4em;
+  margin-bottom: 40px;
+  letter-spacing: 4px;
+  color: #ff3c7a;
+  text-shadow: 0 0 10px #ff3c7a, 0 0 20px #ff3c7a, 0 0 40px #ff3c7a;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.link-btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: rgba(255,255,255,0.05);
+  padding: 15px 25px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2em;
+  transition: 0.4s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.link-btn img {
+  width: 35px;
+  height: 35px;
+  margin-right: 20px;
+  transition: 0.3s;
+}
+
+.link-btn:hover {
+  background: linear-gradient(45deg, #ff3c7a, #00f0ff, #fffa00);
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 0 20px #ff3c7a, 0 0 30px #00f0ff, 0 0 40px #fffa00;
+}
+
+.link-btn:hover img {
+  transform: rotate(20deg) scale(1.2);
+}
+</style>
+</head>
+<body>
+<h1>NILORYX</h1>
+<div class="links">
+  <a class="link-btn" href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" alt="Spotify Logo"> Spotify
+  </a>
+  <a class="link-btn" href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Soundcloud_logo.svg" alt="SoundCloud Logo"> SoundCloud
+  </a>
+  <a class="link-btn" href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube Logo"> YouTube
+  </a>
+  <a class="link-btn" href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Instagram_logo_2016.svg" alt="Instagram Logo"> Instagram
+  </a>
+  <a class="link-btn" href="#" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Music Logo"> Apple Music
+  </a>
+</div>
+</body>
+</html>
